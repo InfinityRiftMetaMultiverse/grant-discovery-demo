@@ -1,0 +1,13 @@
+{
+  "name": "grant-discovery-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Grant finder and application drafts",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve ."
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
